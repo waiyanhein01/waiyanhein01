@@ -1,6 +1,6 @@
 # Hi, I'm Wai Yan Hein
 
-### Full-Stack Developer · Frontend Engineering
+### Frontend Engineering · Full-Stack Developer
 
 I develop web applications with **React, Next.js, TypeScript, and Node.js**, specializing in frontend engineering. My experience includes building reusable interfaces, managing application state, integrating REST APIs, and working across backend services and databases.
 
